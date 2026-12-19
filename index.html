@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sarélle · šivano po tvojim mjerama</title>
-<meta name="claude:search" content="Web stranica modnog brenda Sarélle: ženske haljine i kompleti koji se šivaju po narudžbi, bez zalihe. Posjetitelj gleda četiri modela s fotografijama, bira jedan, upisuje veličinu ili vlastite mjere i dobiva gotovu poruku za narudžbu preko Instagram DM-a. Bijela stranica s fotografijama od ruba do ruba, sitnim crnim tekstom i crnim gumbom za narudžbu. Made-to-order fashion lookbook, custom order form.">
+<meta name="claude:search" content="Web stranica modnog brenda Sarélle: ženske haljine i kompleti koji se šivaju po narudžbi, bez zalihe. Posjetitelj otvara jedan od četiri modela, gleda velike fotografije, bira veličinu ili upisuje vlastite mjere i dobiva gotovu poruku za narudžbu preko Instagram DM-a. Bijela butik stranica s fotografijama preko pola ekrana, sitnim tekstom i crnim gumbom za narudžbu. Made-to-order fashion boutique, product pages, custom order.">
 <meta name="description" content="Sarélle haljine i kompleti šivaju se po narudžbi, u tvojoj veličini ili po tvojim mjerama. Odaberi model i pošalji narudžbu.">
 <link rel="canonical" href="https://sarellebysara.com/">
 <meta property="og:title" content="Sarélle · šivano po tvojim mjerama">
@@ -13,302 +13,249 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Hanken+Grotesk:wght@400;500&family=Libre+Caslon+Text:ital@0;1&display=swap" rel="stylesheet">
 <style>
-/* Layout: a fashion shop, not a magazine. White page, photos edge to edge, one small grotesk for all text; the script wordmark and the kraft footer come from the brand's own logo. */
-:root{--white:#fff;--ink:#111;--grey:#6f6f6f;--line:#e4e4e4;--wash:#f5f5f5;--kraft:#d3b594;--sans:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;--script:"Allura","Snell Roundhand",cursive;color-scheme:light}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--white);color:var(--ink);font:400 14px/1.55 var(--sans);letter-spacing:.01em}
-h1,h2,h3{font:500 14px/1.4 var(--sans);margin:0}
-a{color:inherit}img{max-width:100%;height:auto;display:block}
-.pad{padding-left:20px;padding-right:20px}
-.btn{display:inline-block;background:var(--ink);color:var(--white);font:500 14px/1 var(--sans);text-decoration:none;padding:17px 34px;border:0;border-radius:0;cursor:pointer}
-.btn:hover{background:#333}:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-.note{color:var(--grey)}
+/* Layout: boutique. Home is two campaign photos and the four pieces; each piece opens as a product view with photos on the left half and a sticky order panel on the right. */
+:root{--white:#fff;--ink:#111;--grey:#757575;--line:#e6e3de;--kraft:#d3b594;--sans:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Libre Caslon Text","Iowan Old Style",Georgia,serif;--script:"Allura","Snell Roundhand",cursive;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--ink);font:400 13px/1.6 var(--sans);letter-spacing:.01em}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:400}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:auto;background:#f3f1ee}
+.u{text-decoration:underline;text-underline-offset:4px}
+.g{color:var(--grey)}
+.btn{display:block;width:100%;background:var(--ink);color:var(--white);font:400 13px/1 var(--sans);padding:18px 24px;border:0;border-radius:0;cursor:pointer;text-align:center}
+.btn:hover{background:#333}:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+button.t{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-top:10px;padding-bottom:6px}
-.mark{font:400 44px/1 var(--script);text-decoration:none;grid-column:2}
-nav{display:flex;gap:22px}
-nav a,.top .ig{text-decoration:none;font-size:13px}
-nav a:hover,.top .ig:hover{text-decoration:underline;text-underline-offset:4px}
-.top .ig{justify-self:end}
-@media(max-width:760px){nav,.top .ig{display:none}.top{grid-template-columns:1fr}.mark{grid-column:1;text-align:center;font-size:40px}}
+.top{position:sticky;top:0;z-index:5;background:var(--white);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:8px 32px 4px}
+.mark{font:400 42px/1 var(--script);grid-column:2;text-align:center}
+.top nav{display:flex;gap:26px}.top .r{justify-self:end;display:flex;gap:26px}
+.top a:not(.mark):hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.top{padding:6px 16px 2px}.top nav a:nth-child(n+2),.top .r a:first-child{display:none}.mark{font-size:36px}}
 </style>
-<header class="top pad" id="top">
+<header class="top">
   <nav aria-label="Glavna navigacija"><a href="#modeli">Modeli</a><a href="#kako">Kako naručiti</a><a href="#pitanja">Pitanja</a></nav>
-  <a class="mark" href="#top" aria-label="Sarélle">Sarélle</a>
-  <a class="ig" href="https://www.instagram.com/sarellebysara/" target="_blank" rel="noopener">@sarellebysara</a>
+  <a class="mark" href="#" aria-label="Sarélle, početna">Sarélle</a>
+  <div class="r"><a href="https://www.tiktok.com/@sarellebysara" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/sarellebysara/" target="_blank" rel="noopener">Instagram</a></div>
 </header>
 
+<main id="home">
 <style>
-.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-.tri img{width:100%}
-.lead{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;padding-top:26px;padding-bottom:64px}
-.lead h1{font-size:clamp(22px,2.6vw,30px);font-weight:500;line-height:1.2;letter-spacing:-.01em}
-.lead p{margin:8px 0 0;max-width:34em}
+.duo{display:grid;grid-template-columns:1fr 1fr}
+.say{padding:72px 24px 80px;text-align:center}
+.say h1{font:400 clamp(20px,2.3vw,28px)/1.45 var(--serif);max-width:26em;margin:0 auto}
+.say p{margin-top:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+.tile{display:block;padding-bottom:44px}
+.tile div{padding:14px 32px 0;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.tile h2{font:400 17px/1.3 var(--serif)}
 @media(max-width:760px){
-  .tri{display:flex;gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-  .tri img{flex:0 0 88%;min-width:0;scroll-snap-align:start}
-  .lead{padding-top:20px;padding-bottom:44px}.lead .btn{width:100%;text-align:center}
+  .duo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .duo img{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+  .say{padding:44px 20px 52px}
+  .tile{padding-bottom:30px}.tile div{padding:10px 12px 0;display:block}.tile h2{font-size:15px}
 }
 </style>
-<section aria-label="Sarélle">
-  <div class="tri">
-    <img src="img/krem-profil.jpg" srcset="img/krem-profil.jpg 800w, img/krem-profil-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" alt="Krem maxi haljina dugih rukava s čipkom uz izrez">
-    <img src="img/cipka-okret.jpg" srcset="img/cipka-okret.jpg 800w, img/cipka-okret-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" alt="Čokoladna čipkasta midi haljina">
-    <img src="img/struk-bok.jpg" srcset="img/struk-bok.jpg 800w, img/struk-bok-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" alt="Bijela haljina s crnim čipkastim strukom">
-  </div>
-  <div class="lead pad">
-    <div>
-      <h1>Sašivena po tvojim mjerama.</h1>
-      <p>Svaku haljinu krojimo tek kad je naručiš, u tvojoj veličini ili po tvoja četiri broja: grudi, struk, bokovi, visina. Cijenu i rok dobiješ u poruci prije nego krenemo.</p>
-    </div>
-    <a class="btn" href="#narudzba">Naruči svoj komad</a>
-  </div>
+<section class="duo" aria-label="Sarélle">
+  <img src="img/krem-profil.jpg" srcset="img/krem-profil.jpg 800w, img/krem-profil-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 50vw" width="800" height="1067" alt="Krem maxi haljina dugih rukava s čipkom uz izrez">
+  <img src="img/cipka-front.jpg" srcset="img/cipka-front.jpg 800w, img/cipka-front-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 50vw" width="800" height="1067" alt="Čokoladna čipkasta midi haljina">
+</section>
+<section class="say">
+  <h1>Svaka Sarélle haljina šije se tek kad je naručiš, u tvojoj veličini ili po tvojim mjerama.</h1>
+  <p><a class="u" href="#modeli">Pogledaj modele</a></p>
+</section>
+
+<section class="grid" id="modeli" aria-label="Modeli">
+  <a class="tile" href="#krem-maxi">
+    <img src="img/krem-front.jpg" srcset="img/krem-front.jpg 800w, img/krem-front-1600.jpg 1600w" sizes="50vw" width="800" height="1067" loading="lazy" alt="Krem maxi haljina">
+    <div><h2>Krem maxi haljina</h2><span class="g">Po narudžbi</span></div>
+  </a>
+  <a class="tile" href="#bijela-cipka">
+    <img src="img/struk-sjedi.jpg" srcset="img/struk-sjedi.jpg 800w, img/struk-sjedi-1600.jpg 1600w" sizes="50vw" width="800" height="1067" loading="lazy" alt="Bijela haljina s čipkastim strukom">
+    <div><h2>Bijela haljina s čipkastim strukom</h2><span class="g">Po narudžbi</span></div>
+  </a>
+  <a class="tile" href="#cokoladna-cipka">
+    <img src="img/cipka-okret.jpg" srcset="img/cipka-okret.jpg 800w, img/cipka-okret-1600.jpg 1600w" sizes="50vw" width="800" height="1067" loading="lazy" alt="Čokoladna čipkasta haljina">
+    <div><h2>Čokoladna čipkasta haljina</h2><span class="g">Po narudžbi</span></div>
+  </a>
+  <a class="tile" href="#komplet-volani">
+    <img src="img/volani-boje.jpg" width="718" height="1280" loading="lazy" alt="Bijeli komplet s volanima">
+    <div><h2>Bijeli komplet s volanima</h2><span class="g">Po narudžbi</span></div>
+  </a>
 </section>
 
 <style>
-.look{padding-bottom:56px}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-.shots.two{grid-template-columns:repeat(2,1fr);max-width:66.666%}
-.shots img{width:100%}
-.cap{display:grid;grid-template-columns:1fr auto;gap:2px 24px;padding-top:12px}
-.cap h3{font-weight:500}
-.cap p{margin:0;grid-column:1;color:var(--grey);max-width:44em}
-.cap .buy{grid-column:2;grid-row:1/3;text-align:right;white-space:nowrap}
-.cap .buy span{display:block;color:var(--grey)}
-.draftnote{padding-bottom:14px;color:var(--grey);font-size:12px}
-@media(max-width:760px){
-  .shots,.shots.two{display:flex;max-width:none;overflow-x:auto;scroll-snap-type:x mandatory;gap:2px;scrollbar-width:none}
-  .shots img{flex:0 0 80%;min-width:0;scroll-snap-align:start}
-  .shots.two img{flex-basis:62%}
-  .look{padding-bottom:40px}
-}
-</style>
-<section id="modeli">
-  <p class="draftnote pad">Radni nazivi i opisi modela</p>
-
-  <article class="look">
-    <div class="shots">
-      <img src="img/krem-front.jpg" srcset="img/krem-front.jpg 800w, img/krem-front-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Krem maxi haljina sprijeda">
-      <img src="img/krem-profil.jpg" srcset="img/krem-profil.jpg 800w, img/krem-profil-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Krem maxi haljina, profil">
-      <img src="img/krem-ledja.jpg" srcset="img/krem-ledja.jpg 800w, img/krem-ledja-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Krem maxi haljina s leđa, vezanje u struku">
-    </div>
-    <div class="cap pad">
-      <h3>Krem maxi haljina</h3>
-      <div class="buy"><button class="link pick" type="button" data-model="Krem maxi haljina">Naruči ovaj model</button><span>Cijena na upit</span></div>
-      <p>Čipka uz V-izrez, dugi rukav i traka na leđima koju stegneš koliko želiš.</p>
-    </div>
-  </article>
-
-  <article class="look">
-    <div class="shots">
-      <img src="img/struk-sjedi.jpg" srcset="img/struk-sjedi.jpg 800w, img/struk-sjedi-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Bijela haljina s crnim čipkastim strukom, sjedeći kadar">
-      <img src="img/struk-stoji.jpg" srcset="img/struk-stoji.jpg 800w, img/struk-stoji-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Bijela haljina s crnim čipkastim strukom, cijela dužina">
-      <img src="img/struk-bok.jpg" srcset="img/struk-bok.jpg 800w, img/struk-bok-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Bijela haljina s crnim čipkastim strukom, pogled s boka">
-    </div>
-    <div class="cap pad">
-      <h3>Bijela haljina s čipkastim strukom</h3>
-      <div class="buy"><button class="link pick" type="button" data-model="Bijela haljina s čipkastim strukom">Naruči ovaj model</button><span>Cijena na upit</span></div>
-      <p>Crna čipka crta struk, a suknja pada do poda.</p>
-    </div>
-  </article>
-
-  <article class="look">
-    <div class="shots">
-      <img src="img/cipka-front.jpg" srcset="img/cipka-front.jpg 800w, img/cipka-front-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Smeđa čipkasta midi haljina sprijeda">
-      <img src="img/cipka-bok.jpg" srcset="img/cipka-bok.jpg 800w, img/cipka-bok-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Smeđa čipkasta midi haljina s boka">
-      <img src="img/cipka-okret.jpg" srcset="img/cipka-okret.jpg 800w, img/cipka-okret-1600.jpg 1600w" sizes="(max-width:760px) 88vw, 34vw" width="800" height="1067" loading="lazy" alt="Smeđa čipkasta midi haljina s leđa">
-    </div>
-    <div class="cap pad">
-      <h3>Čokoladna čipkasta haljina</h3>
-      <div class="buy"><button class="link pick" type="button" data-model="Čokoladna čipkasta haljina">Naruči ovaj model</button><span>Cijena na upit</span></div>
-      <p>Zatvorena do vrata, prozirna na rukavima, čipka od ovratnika do ruba.</p>
-    </div>
-  </article>
-
-  <article class="look">
-    <div class="shots two">
-      <img src="img/volani-sjedi.jpg" width="718" height="1280" loading="lazy" alt="Bijeli komplet s volanima, sjedeći kadar">
-      <img src="img/volani-boje.jpg" width="718" height="1280" loading="lazy" alt="Bijeli komplet s volanima uz iste komade u drugim bojama">
-    </div>
-    <div class="cap pad">
-      <h3>Bijeli komplet s volanima</h3>
-      <div class="buy"><button class="link pick" type="button" data-model="Bijeli komplet s volanima">Naruči ovaj model</button><span>Cijena na upit</span></div>
-      <p>Dva komada koja nosiš zajedno ili odvojeno. Boju biraš sama.</p>
-    </div>
-  </article>
-</section>
-
-<style>
-.how{border-top:1px solid var(--line);padding-top:48px;padding-bottom:56px;display:grid;grid-template-columns:1fr 2fr;gap:24px 40px}
-.how h2,.faq h2,.order h2{font-size:20px;font-weight:500;letter-spacing:-.005em}
-.how ol{margin:0;padding:0 0 0 1.3em;display:grid;gap:14px;max-width:38em}
-.how li::marker{color:var(--grey)}
-.how li span{color:var(--grey)}
-@media(max-width:760px){.how{grid-template-columns:1fr;padding-top:36px;padding-bottom:40px}}
-</style>
-<section class="how pad" id="kako">
-  <h2>Kako naručiti</h2>
-  <ol>
-    <li>Odaberi model. <span>Jedan od četiri kroja ili svoja ideja.</span></li>
-    <li>Pošalji veličinu ili mjere. <span>Grudi, struk, bokovi i visina su dovoljni.</span></li>
-    <li>Dobij potvrdu. <span>U poruci ti javimo cijenu i rok izrade. Tek tada krećemo.</span></li>
-    <li>Šivamo i šaljemo. <span>Komad se izrađuje samo za tebe i stiže na tvoju adresu.</span></li>
-  </ol>
-</section>
-
-<style>
-#narudzba{background:var(--wash)}
-.order{display:grid;grid-template-columns:1fr 2fr;gap:24px 40px;padding-top:48px;padding-bottom:56px;align-items:start}
-.order aside p{margin:10px 0 0;max-width:26em;color:var(--grey)}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;max-width:640px}
-.f{display:flex;flex-direction:column;gap:6px;min-width:0}.full{grid-column:1/-1}
-label,legend{font-size:13px;color:var(--ink)}
-input,select,textarea{font:400 16px/1.3 var(--sans);color:var(--ink);background:var(--white);border:1px solid #cfcfcf;border-radius:0;padding:12px;width:100%}
-input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:0}
-textarea{min-height:84px;resize:vertical}
-fieldset{border:0;margin:0;padding:0;display:flex;gap:20px;flex-wrap:wrap}
-fieldset label{display:flex;align-items:center;gap:8px;font-size:14px}
-fieldset input{width:auto;accent-color:var(--ink)}
-.mj{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-@media(max-width:520px){.mj{grid-template-columns:repeat(2,1fr)}}
-form .btn{width:100%;padding:19px}
-#err{color:#a11616;margin:0;min-height:1em}
-#out{grid-column:1/-1;border-top:1px solid #cfcfcf;padding-top:18px;display:none;flex-direction:column;gap:12px}
-#out.on{display:flex}
-#msg{white-space:pre-wrap;background:var(--white);border:1px solid #cfcfcf;padding:14px;font:400 14px/1.5 var(--sans);margin:0}
-.row{display:flex;gap:10px;flex-wrap:wrap}
-.ghost{background:var(--white);border:1px solid var(--ink);color:var(--ink);font:500 14px/1 var(--sans);padding:14px 20px;cursor:pointer;text-decoration:none}
-@media(max-width:760px){.order{grid-template-columns:1fr;padding-top:36px;padding-bottom:40px}form{grid-template-columns:1fr}}
-</style>
-<section id="narudzba">
-  <div class="order pad">
-    <aside>
-      <h2>Narudžba</h2>
-      <p>Ispuni obrazac i dobit ćeš gotovu poruku. Pošalješ je nama u Instagram DM, a mi odgovorimo s cijenom i rokom. Ništa ne plaćaš dok ne potvrdiš ponudu.</p>
-    </aside>
-    <form id="orderForm" novalidate>
-      <div class="f full"><label for="model">Model</label>
-        <select id="model">
-          <option>Krem maxi haljina</option>
-          <option>Bijela haljina s čipkastim strukom</option>
-          <option>Čokoladna čipkasta haljina</option>
-          <option>Bijeli komplet s volanima</option>
-          <option>Vlastita ideja</option>
-        </select></div>
-      <div class="f full">
-        <fieldset><legend style="width:100%;margin-bottom:8px">Veličina</legend>
-          <label><input type="radio" name="vel" id="velStd" checked> Standardna veličina</label>
-          <label><input type="radio" name="vel" id="velMj"> Moje mjere</label>
-        </fieldset></div>
-      <div class="f full" id="stdBox"><label for="size">Konfekcijski broj</label>
-        <select id="size"><option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option></select></div>
-      <div class="f full" id="mjBox" hidden>
-        <div class="mj">
-          <div class="f"><label for="grudi">Grudi (cm)</label><input id="grudi" inputmode="numeric"></div>
-          <div class="f"><label for="struk">Struk (cm)</label><input id="struk" inputmode="numeric"></div>
-          <div class="f"><label for="bokovi">Bokovi (cm)</label><input id="bokovi" inputmode="numeric"></div>
-          <div class="f"><label for="visina">Visina (cm)</label><input id="visina" inputmode="numeric"></div>
-        </div></div>
-      <div class="f"><label for="boja">Boja</label><input id="boja" placeholder="npr. krem, bijela, crna"></div>
-      <div class="f"><label for="grad">Grad i država</label><input id="grad" placeholder="za dostavu"></div>
-      <div class="f"><label for="ime">Ime</label><input id="ime" autocomplete="given-name"></div>
-      <div class="f"><label for="ig">Tvoj Instagram</label><input id="ig" placeholder="@korisnickoime"></div>
-      <div class="f full"><label for="napomena">Napomena</label><textarea id="napomena" placeholder="Dužina, prigoda, datum do kojeg ti treba, izmjene na kroju"></textarea></div>
-      <div class="f full"><p id="err" role="alert"></p><button class="btn" type="submit">Pripremi moju narudžbu</button></div>
-      <div id="out" aria-live="polite">
-        <label for="msg">Tvoja poruka za Sarélle</label>
-        <pre id="msg"></pre>
-        <div class="row">
-          <button class="ghost" type="button" id="copy">Kopiraj poruku</button>
-          <a class="ghost" href="https://ig.me/m/sarellebysara" target="_blank" rel="noopener">Otvori Instagram DM</a>
-        </div>
-        <p class="note" style="margin:0">Kopiraj poruku, otvori DM i zalijepi je. Narudžba vrijedi tek kad ti potvrdimo cijenu i rok.</p>
-      </div>
-    </form>
-  </div>
-</section>
-
-<style>
-.faq{display:grid;grid-template-columns:1fr 2fr;gap:24px 40px;padding-top:48px;padding-bottom:64px}
-.faq>div{max-width:640px}
-details{border-bottom:1px solid var(--line);padding:14px 0}
+.info{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+.info>div{padding:64px 32px 72px}
+.info>div+div{border-left:1px solid var(--line)}
+.info h2{font:400 20px/1.3 var(--serif);margin-bottom:22px}
+.info ol{margin:0;padding:0 0 0 1.2em;display:grid;gap:12px;max-width:34em}
+.info li::marker{color:var(--grey)}
+details{border-bottom:1px solid var(--line);padding:13px 0;max-width:36em}
 details:first-of-type{border-top:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:500}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-weight:400}
-details[open] summary::after{content:"–"}
-details p{margin:8px 0 0;color:var(--grey)}
-@media(max-width:760px){.faq{grid-template-columns:1fr;padding-top:36px;padding-bottom:44px}}
+summary::after{content:"+"}details[open] summary::after{content:"–"}
+details p{margin-top:8px;color:var(--grey)}
+@media(max-width:760px){.info{grid-template-columns:1fr}.info>div{padding:40px 20px 44px}.info>div+div{border-left:0;border-top:1px solid var(--line)}}
 </style>
-<section class="faq pad" id="pitanja">
-  <h2>Pitanja</h2>
-  <div>
+<section class="info">
+  <div id="kako">
+    <h2>Kako naručiti</h2>
+    <ol>
+      <li>Otvori model koji ti se sviđa. <span class="g">Imaš svoju ideju? Pošalji nam je u poruci.</span></li>
+      <li>Odaberi veličinu ili upiši svoje mjere. <span class="g">Grudi, struk, bokovi i visina su dovoljni.</span></li>
+      <li>Pošalji nam gotovu poruku na Instagram. <span class="g">Javimo ti cijenu i rok izrade.</span></li>
+      <li>Potvrdiš, mi šijemo i šaljemo. <span class="g">Ništa ne plaćaš prije potvrde.</span></li>
+    </ol>
+  </div>
+  <div id="pitanja">
+    <h2>Pitanja</h2>
     <details open><summary>Zašto nemate gotove komade?</summary><p>Gotova haljina je krojena za nekog prosječnog. Tvoju krojimo tek nakon narudžbe, pa dobivaš svoju veličinu, svoju dužinu i svoju boju.</p></details>
     <details><summary>Koliko traje izrada?</summary><p>Rok ovisi o modelu i tkanini. Točan datum dobiješ u poruci prije nego potvrdiš narudžbu. Ako ti komad treba do određenog dana, napiši to u napomeni.</p></details>
     <details><summary>Kako da se izmjerim?</summary><p>Krojačkim metrom izmjeri opseg grudi na najširem dijelu, struk na najužem i bokove na najširem dijelu. Dodaj visinu. Ako nisi sigurna, javi se i pomoći ćemo ti.</p></details>
     <details><summary>Koliko košta i kako plaćam?</summary><p>Cijenu i način plaćanja dogovaramo u poruci, ovisno o modelu i izmjenama. Ne plaćaš ništa dok ne potvrdiš ponudu.</p></details>
   </div>
 </section>
+</main>
 
 <style>
-footer{background:var(--kraft);color:var(--white);padding-top:44px;padding-bottom:104px;text-align:center}
+.pdp{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+.pdp .panel{position:sticky;top:64px;padding:56px clamp(24px,6vw,96px) 64px;max-width:640px}
+.pdp .back{display:inline-block;margin-bottom:34px}
+.pdp h1{font:400 22px/1.3 var(--serif)}
+.pdp .price{margin-top:8px}
+.tabs{display:flex;gap:22px;margin:30px 0 16px;font-size:12px}
+.tabs button[aria-selected=true]{text-decoration:underline;text-underline-offset:6px}
+.tabp{min-height:6.4em;max-width:34em}
+.row{display:flex;gap:18px;align-items:baseline;margin-top:22px;flex-wrap:wrap}
+.row>span:first-child{width:64px;color:var(--grey)}
+.sz{display:flex;gap:18px;flex-wrap:wrap}
+.sz button{color:var(--grey);padding:2px 0}
+.sz button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+.mj{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.mj label,.fld label{display:block;font-size:12px;color:var(--grey);margin-bottom:4px}
+input,textarea{font:400 16px/1.3 var(--sans);color:var(--ink);background:var(--white);border:0;border-bottom:1px solid #bdbdbd;border-radius:0;padding:8px 0;width:100%}
+input:focus,textarea:focus{outline:0;border-bottom-color:var(--ink)}
+textarea{resize:vertical;min-height:40px}
+.fld{margin-top:18px}
+.err{color:#a11616;min-height:1.6em;margin-top:14px}
+.out{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.out pre{white-space:pre-wrap;font:400 13px/1.6 var(--sans);margin:8px 0 16px;padding:14px;background:#f6f4f1}
+.out .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ghost{display:block;text-align:center;border:1px solid var(--ink);background:var(--white);color:var(--ink);font:400 13px/1 var(--sans);padding:15px 10px;cursor:pointer}
+.it{font:italic 400 14px/1.5 var(--serif);margin-top:22px}
+@media(max-width:760px){
+  .pdp{grid-template-columns:1fr}
+  .pdp .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .pdp .shots img{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+  .pdp .panel{position:static;padding:22px 20px 110px}
+  .pdp .back{margin-bottom:18px}
+  .mj{grid-template-columns:repeat(2,1fr)}
+}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 12px;background:var(--white);border-top:1px solid var(--line);display:none}
+@media(max-width:760px){body.onpdp .bar{display:block}}
+footer{background:var(--kraft);padding:48px 24px 52px;text-align:center}
 footer .mark{display:block;font-size:64px;color:var(--white)}
-footer p{margin:14px 0 0;color:#3b2c1f}
-footer p a{margin:0 10px;text-underline-offset:4px}
-.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 12px;background:var(--white);border-top:1px solid var(--line);display:none}
-.bar .btn{display:block;text-align:center}
-@media(max-width:760px){.bar{display:block}}
-@media(min-width:761px){footer{padding-bottom:48px}}
+footer p{margin-top:14px;color:#3b2c1f}footer p a{margin:0 10px}
 </style>
-<footer class="pad">
+<div id="pdps"></div>
+<noscript><p style="padding:24px 32px">Za narudžbu nam piši na Instagram: <a class="u" href="https://www.instagram.com/sarellebysara/">@sarellebysara</a></p></noscript>
+
+<footer>
   <span class="mark">Sarélle</span>
-  <p><a href="https://www.instagram.com/sarellebysara/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@sarellebysara" target="_blank" rel="noopener">TikTok</a></p>
+  <p><a class="u" href="https://www.instagram.com/sarellebysara/" target="_blank" rel="noopener">Instagram</a><a class="u" href="https://www.tiktok.com/@sarellebysara" target="_blank" rel="noopener">TikTok</a></p>
 </footer>
-<div class="bar"><a class="btn" href="#narudzba">Naruči svoj komad</a></div>
+<div class="bar"><button class="btn" type="button" id="barBtn">Naruči ovaj model</button></div>
 
 <script>
-const $=id=>document.getElementById(id);
-function syncSize(){const mj=$('velMj').checked;$('mjBox').hidden=!mj;$('stdBox').hidden=mj}
-$('velStd').addEventListener('change',syncSize);$('velMj').addEventListener('change',syncSize);
-document.querySelectorAll('.pick').forEach(b=>b.addEventListener('click',()=>{
-  $('model').value=b.dataset.model;$('model').dispatchEvent(new Event('input',{bubbles:true}));
-  $('narudzba').scrollIntoView();$('model').focus({preventScroll:true});
-}));
-function buildMessage(){
-  const v=id=>$(id).value.trim();
-  const lines=['Bok! Želim naručiti:','Model: '+v('model')];
-  if($('velMj').checked){lines.push('Mjere: grudi '+v('grudi')+' cm, struk '+v('struk')+' cm, bokovi '+v('bokovi')+' cm, visina '+v('visina')+' cm')}
-  else lines.push('Veličina: '+v('size'));
-  if(v('boja'))lines.push('Boja: '+v('boja'));
-  if(v('grad'))lines.push('Dostava: '+v('grad'));
-  if(v('napomena'))lines.push('Napomena: '+v('napomena'));
-  lines.push('Ime: '+v('ime')+(v('ig')?' ('+v('ig')+')':''));
-  lines.push('Molim cijenu i rok izrade. Hvala!');
-  return lines.join('\n');
+const P=[
+ {id:'krem-maxi',name:'Krem maxi haljina',opis:'Čipka uz V-izrez, dugi rukav i traka na leđima koju stegneš koliko želiš. Uska do koljena, pa pada do poda.',shots:[['krem-front','sprijeda'],['krem-profil','profil'],['krem-ledja','s leđa, vezanje u struku']]},
+ {id:'bijela-cipka',name:'Bijela haljina s čipkastim strukom',opis:'Crna čipka crta struk, a suknja pada do poda. Dubok V-izrez i gola leđa.',shots:[['struk-sjedi','sjedeći kadar'],['struk-stoji','cijela dužina'],['struk-bok','s boka']]},
+ {id:'cokoladna-cipka',name:'Čokoladna čipkasta haljina',opis:'Zatvorena do vrata, prozirna na rukavima, čipka od ovratnika do ruba. Midi dužina.',shots:[['cipka-front','sprijeda'],['cipka-bok','s boka'],['cipka-okret','s leđa']]},
+ {id:'komplet-volani',name:'Bijeli komplet s volanima',opis:'Top širokih rukava s vezanjem sprijeda i donji dio na volane. Nosiš ih zajedno ili odvojeno, a boju biraš sama.',shots:[['volani-boje','uz iste komade u drugim bojama',1],['volani-sjedi','sjedeći kadar',1]]}
+];
+const MJ=[['grudi','Grudi'],['struk','Struk'],['bokovi','Bokovi'],['visina','Visina']];
+const TAB={mjere:'Krojačkim metrom izmjeri opseg grudi na najširem dijelu, struk na najužem i bokove na najširem dijelu. Dodaj visinu. Mjere upisuješ u centimetrima.',izrada:'Šije se nakon narudžbe, samo za tebe. Cijenu i rok izrade potvrđujemo u poruci prije nego krenemo, a ništa ne plaćaš prije potvrde.'};
+const img=(n,alt,reel)=>reel?`<img src="img/${n}.jpg" width="718" height="1280" loading="lazy" alt="${alt}">`:`<img src="img/${n}.jpg" srcset="img/${n}.jpg 800w, img/${n}-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 50vw" width="800" height="1067" loading="lazy" alt="${alt}">`;
+document.getElementById('pdps').innerHTML=P.map(p=>`
+<article class="pdp" id="${p.id}" hidden>
+  <div class="shots">${p.shots.map(s=>img(s[0],p.name+', '+s[1],s[2])).join('')}</div>
+  <div class="panel">
+    <a class="back g" href="#modeli">Svi modeli</a>
+    <h1>${p.name}</h1>
+    <p class="price g">Cijena na upit</p>
+    <div class="tabs" role="tablist">
+      <button class="t" role="tab" aria-selected="true" data-tab="opis">Opis</button>
+      <button class="t" role="tab" aria-selected="false" data-tab="mjere">Mjere</button>
+      <button class="t" role="tab" aria-selected="false" data-tab="izrada">Izrada i plaćanje</button>
+    </div>
+    <p class="tabp" role="tabpanel">${p.opis}</p>
+    <div class="row"><span>Veličina</span><div class="sz">${['XS','S','M','L','XL'].map(s=>`<button class="t" type="button" aria-pressed="false" data-size="${s}">${s}</button>`).join('')}<button class="t" type="button" aria-pressed="false" data-size="mjere">Po mojim mjerama</button></div></div>
+    <div class="mj" hidden>${MJ.map(m=>`<div><label for="${p.id}-${m[0]}">${m[1]} (cm)</label><input id="${p.id}-${m[0]}" inputmode="numeric"></div>`).join('')}</div>
+    <div class="fld"><label for="${p.id}-boja">Boja i napomena</label><textarea id="${p.id}-boja" rows="1" placeholder="npr. krem, kraća dužina, treba mi do 15. siječnja"></textarea></div>
+    <p class="err" role="alert"></p>
+    <button class="btn order" type="button">Naruči ovaj model</button>
+    <div class="out" hidden aria-live="polite">
+      <span class="g">Tvoja poruka za Sarélle</span>
+      <pre></pre>
+      <div class="two"><button class="ghost copy" type="button">Kopiraj poruku</button><a class="ghost" href="https://ig.me/m/sarellebysara" target="_blank" rel="noopener">Otvori Instagram</a></div>
+      <p class="g" style="margin-top:12px">Kopiraj poruku i zalijepi je u naš DM. Javimo ti cijenu i rok.</p>
+    </div>
+    <p class="it">Šivano po narudžbi, jedan komad za jednu osobu.</p>
+  </div>
+</article>`).join('');
+
+document.querySelectorAll('.pdp').forEach(el=>{
+  const p=P.find(x=>x.id===el.id),q=s=>el.querySelector(s);let size=null;
+  el.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{
+    el.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));
+    q('.tabp').textContent=b.dataset.tab==='opis'?p.opis:TAB[b.dataset.tab];
+  }));
+  el.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{
+    size=b.dataset.size;el.querySelectorAll('[data-size]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    q('.mj').hidden=size!=='mjere';q('.err').textContent='';
+  }));
+  q('.order').addEventListener('click',()=>{
+    const v=k=>document.getElementById(p.id+'-'+k).value.trim();let err='';
+    if(!size)err='Odaberi veličinu ili "Po mojim mjerama".';
+    else if(size==='mjere'&&MJ.some(m=>!/^\d{2,3}([.,]\d)?$/.test(v(m[0]))))err='Upiši sve četiri mjere u centimetrima, samo brojeve.';
+    q('.err').textContent=err;if(err)return;
+    const L=['Bok! Želim naručiti:','Model: '+p.name];
+    L.push(size==='mjere'?'Mjere: '+MJ.map(m=>m[1].toLowerCase()+' '+v(m[0])+' cm').join(', '):'Veličina: '+size);
+    if(v('boja'))L.push('Boja i napomena: '+v('boja'));
+    L.push('Molim cijenu i rok izrade. Hvala!');
+    q('.out pre').textContent=L.join('\n');q('.out').hidden=false;q('.out').scrollIntoView({block:'nearest'});
+  });
+  q('.copy').addEventListener('click',async()=>{
+    const b=q('.copy'),pre=q('.out pre');
+    try{await navigator.clipboard.writeText(pre.textContent);b.textContent='Kopirano'}
+    catch(_){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Označeno, kopiraj ručno'}
+    setTimeout(()=>b.textContent='Kopiraj poruku',2500);
+  });
+});
+
+function route(){
+  const id=location.hash.slice(1),on=P.some(p=>p.id===id);
+  document.getElementById('home').hidden=on;
+  document.querySelectorAll('.pdp').forEach(e=>e.hidden=e.id!==id);
+  document.body.classList.toggle('onpdp',on);
+  if(on)scrollTo(0,0);
+  else if(id){const t=document.getElementById(id);if(t)t.scrollIntoView()}
+  else scrollTo(0,0);
 }
-$('orderForm').addEventListener('submit',e=>{
-  e.preventDefault();
-  const v=id=>$(id).value.trim();let err='';
-  if(!v('ime'))err='Upiši svoje ime da znamo kome šivamo.';
-  else if($('velMj').checked&&['grudi','struk','bokovi','visina'].some(i=>!/^\d{2,3}([.,]\d)?$/.test(v(i))))err='Upiši sve četiri mjere u centimetrima, samo brojeve.';
-  $('err').textContent=err;if(err)return;
-  $('msg').textContent=buildMessage();$('out').classList.add('on');$('out').scrollIntoView({block:'nearest'});
+addEventListener('hashchange',route);route();
+if('IntersectionObserver' in window){const bar=document.querySelector('.bar');const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.target.closest('.pdp').hidden)bar.style.visibility=e.isIntersecting?'hidden':'visible'}));document.querySelectorAll('.order').forEach(o=>io.observe(o));addEventListener('hashchange',()=>bar.style.visibility='visible')}
+document.getElementById('barBtn').addEventListener('click',()=>{
+  const el=document.querySelector('.pdp:not([hidden])');if(!el)return;
+  el.querySelector('.row').scrollIntoView({block:'center'});
 });
-$('copy').addEventListener('click',async()=>{
-  const b=$('copy');
-  try{await navigator.clipboard.writeText($('msg').textContent);b.textContent='Kopirano'}
-  catch(_){const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Označeno, kopiraj ručno'}
-  setTimeout(()=>b.textContent='Kopiraj poruku',2500);
-});
-addEventListener('DOMContentLoaded',()=>setTimeout(syncSize,300));
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
