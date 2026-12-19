@@ -1,0 +1,22 @@
+Sarélle – logo paket (verzija 1.0, prosinac 2026.)
+
+DATOTEKE
+wordmark  = potpis (glavni logo)          cream / ink / kraft / choc
+lockup    = potpis + "BY SARA"            cream / ink
+badge     = pečat (krug)                  kraft / ink / cream
+monogram  = slovo S u krugu               kraft / ink
+SVG = za tisak i web (oštro u svakoj veličini). PNG = prozirna pozadina, za Canvu i Instagram.
+
+BOJE
+Papir     #FBF7EE   RGB 251, 247, 238
+Kraft     #C4A286   RGB 196, 162, 134
+Krem      #FBF3E1   RGB 251, 243, 225
+Čokolada  #4A3428   RGB 74, 52, 40
+Tinta     #111111   RGB 17, 17, 17
+Kamen     #6B6560   (sitan tekst)
+Linija    #E6DFD3   (tanke crte)
+
+PISMA (besplatna, Google Fonts, dostupna u Canvi)
+Libre Caslon Text – naslovi, imena modela
+Hanken Grotesk    – sav ostali tekst
+Potpis u logotipu nacrtan je prema pismu WindSong; koristi se samo kao gotova slika.
