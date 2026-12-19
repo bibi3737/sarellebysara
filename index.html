@@ -7,6 +7,9 @@
 <meta name="claude:search" content="Web stranica modnog brenda Sarélle: ženske haljine i kompleti koji se šivaju po narudžbi, bez zalihe. Posjetitelj otvara jedan od četiri modela, gleda velike fotografije, bira veličinu ili upisuje vlastite mjere i dobiva gotovu poruku za narudžbu preko Instagram DM-a. Bijela butik stranica s fotografijama preko pola ekrana, sitnim tekstom i crnim gumbom za narudžbu. Made-to-order fashion boutique, product pages, custom order.">
 <meta name="description" content="Sarélle haljine i kompleti šivaju se po narudžbi, u tvojoj veličini ili po tvojim mjerama. Odaberi model i pošalji narudžbu.">
 <link rel="canonical" href="https://sarellebysara.com/">
+<link rel="alternate" hreflang="hr" href="https://sarellebysara.com/">
+<link rel="alternate" hreflang="en" href="https://sarellebysara.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://sarellebysara.com/">
 <meta property="og:title" content="Sarélle · šivano po tvojim mjerama">
 <meta property="og:description" content="Haljine i kompleti koji se šivaju tek kad ih naručiš.">
 <meta property="og:image" content="https://sarellebysara.com/img/krem-front-1600.jpg">
@@ -48,7 +51,7 @@ body.attop .top{background:transparent;color:#fff}body.attop .top .mark{opacity:
 <header class="top">
   <nav aria-label="Glavna navigacija"><a href="#modeli">Modeli</a><a href="#kako">Kako naručiti</a><a href="#pitanja">Pitanja</a></nav>
   <a class="mark" href="#" aria-label="Sarélle, početna">Sarélle</a>
-  <div class="r"><a href="https://www.tiktok.com/@sarellebysara" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/sarellebysara/" target="_blank" rel="noopener">Instagram</a></div>
+  <div class="r"><a href="https://www.tiktok.com/@sarellebysara" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/sarellebysara/" target="_blank" rel="noopener">Instagram</a><a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a></div>
 </header>
 
 <main id="home">
@@ -286,6 +289,7 @@ document.querySelectorAll('.pdp').forEach(el=>{
 });
 
 function route(){
+  const lg=document.querySelector('.lang');lg.href=lg.getAttribute('href').split('#')[0]+location.hash;
   const id=location.hash.slice(1),on=P.some(p=>p.id===id);
   document.getElementById('home').hidden=on;
   document.querySelectorAll('.pdp').forEach(e=>e.hidden=e.id!==id);
